@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { createClient, Session } from '@supabase/supabase-js';
-import { samplePosts } from '../../src/features/knowledge/samplePosts';
+import { samplePosts } from './samplePosts';
 import { ChallengeQuestionManager } from './ChallengeQuestionManager';
 import { TodayDiscoveryManager } from './TodayDiscoveryManager';
 import { CategoryManager, type Category } from './CategoryManager';
